@@ -1,0 +1,16 @@
+torch
+torchvision
+torchaudio
+opencv-python-headless
+numpy
+librosa
+facenet-pytorch
+timm
+gdown
+wandb
+scipy
+filelock
+scikit-learn
+matplotlib
+tqdm
+jupyter
